@@ -4,7 +4,7 @@ A production-ready air cargo booking and tracking system built with the MERN sta
 
 ---
 
-## 📋 Assignment Requirements Checklist
+## Assignment Requirements Checklist
 
 | Requirement | Status | Implementation |
 |-------------|--------|----------------|
@@ -21,7 +21,7 @@ A production-ready air cargo booking and tracking system built with the MERN sta
 
 ---
 
-## 🛠️ Tech Stack & Justification
+## Tech Stack & Justification
 
 | Technology | Purpose | Why Chosen |
 |------------|---------|------------|
@@ -34,7 +34,7 @@ A production-ready air cargo booking and tracking system built with the MERN sta
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 ```
 ┌─────────────┐     ┌─────────────────────────────────────┐     ┌─────────────┐
@@ -80,7 +80,7 @@ A production-ready air cargo booking and tracking system built with the MERN sta
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 - Node.js v18+
@@ -136,7 +136,7 @@ npm run dev
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Flight Routes
 
@@ -158,7 +158,7 @@ npm run dev
 
 ---
 
-## 🔒 Concurrency Control (Distributed Locking)
+## Concurrency Control (Distributed Locking)
 
 **Problem**: Multiple users updating the same booking simultaneously can cause race conditions.
 
@@ -190,7 +190,7 @@ async departBooking(ref_id, location, flight_info) {
 
 ---
 
-## 📊 Database Indexing
+## Database Indexing
 
 ```javascript
 // flight.model.js
@@ -208,7 +208,7 @@ bookingSchema.index({ status: 1 });
 
 ---
 
-## 🚀 Caching Strategy
+## Caching Strategy
 
 Flight routes are cached in Redis to reduce database load:
 
@@ -224,7 +224,7 @@ await redisService.set(cacheKey, flights, 3600);  // TTL: 1 hour
 
 ---
 
-## 📝 Logging
+## Logging
 
 Winston logger configured for both development and production:
 
@@ -245,7 +245,7 @@ const logger = winston.createLogger({
 
 ---
 
-## 🖥️ UI Features
+##  UI Features
 
 | Page | Features |
 |------|----------|
@@ -254,7 +254,7 @@ const logger = winston.createLogger({
 
 ---
 
-## 🧪 Testing with Curl
+## Testing with Curl
 
 ```bash
 # 1. Create Booking
@@ -284,26 +284,11 @@ curl http://localhost:4000/api/bookings/{REF_ID}
 
 ---
 
-## 📚 Additional Documentation
+## Additional Documentation
 
 - **[DOCS.md](./DOCS.md)** - Detailed HLD/LLD with diagrams
 - **[API.md](./API.md)** - Full API reference
 
 ---
 
-## 🎥 Demo Video
 
-The recorded demo covers:
-1. Flight search (direct + transit routes)
-2. Booking creation via UI
-3. Status transitions via curl (Depart → Arrive → Cancel blocked)
-4. Booking history with timeline
-5. Brief code walkthrough (Redis locking)
-
----
-
-## ⚠️ Notes for Evaluator
-
-1. **Redis Required**: Ensure Redis is running for locking and caching.
-2. **MongoDB**: Configure `MONGO_URI` in `.env` (local or Atlas).
-3. **Port**: Backend runs on `4000` by default.
