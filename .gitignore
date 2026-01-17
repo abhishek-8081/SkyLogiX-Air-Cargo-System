@@ -1,0 +1,66 @@
+# =========================
+# OS-generated files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+backend/.env
+!.env.example
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+vendor/
+venv/
+.env/
+__pycache__/
+*.py[cod]
+
+# =========================
+# Build / dist
+# =========================
+dist/
+build/
+out/
+target/
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# =========================
+# Testing & coverage
+# =========================
+coverage/
+.nyc_output/
+*.lcov
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+*.old
